@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ahmed Mostafa
 
-<!--
-**Eng-Ahmed-Mostafa/Eng-Ahmed-Mostafa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer working with Laravel and Angular. Final-year Computer Science student at Zagazig University, graduating in 2026.
 
-Here are some ideas to get you started:
+## Links
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Portfolio: https://ahmed-dev.freehosting.dev
+- GitHub: https://github.com/Eng-Ahmed-Mostafa
+- LinkedIn: https://www.linkedin.com/in/ahmed-hash-developer/
+
+## Selected projects
+
+- [chat_app](https://github.com/Eng-Ahmed-Mostafa/chat_app): real-time chat with Laravel, Livewire and Reverb
+- [school_management_system](https://github.com/Eng-Ahmed-Mostafa/school_management_system): bilingual school admin panel
+- [cv_e-commerce](https://github.com/Eng-Ahmed-Mostafa/cv_e-commerce): e-commerce app with a web storefront and a JWT API
+- [ITI_Final_Project](https://github.com/Eng-Ahmed-Mostafa/ITI_Final_Project): bilingual blog and CMS
+- [invoices](https://github.com/Eng-Ahmed-Mostafa/invoices): invoice management dashboard
