@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed Mostafa
 
-Full-stack developer working with Laravel and Angular. Final-year Computer Science student at Zagazig University, graduating in 2026.
+Full-stack developer working with Laravel and Angular. Final-year Information Technology student at Zagazig University, graduating in 2027.
 
 ## Links
 
