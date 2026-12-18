@@ -10,8 +10,8 @@ Full-stack developer working with Laravel and Angular. Final-year Computer Scien
 
 ## Selected projects
 
-- [chat_app](https://github.com/Eng-Ahmed-Mostafa/chat_app): real-time chat with Laravel, Livewire and Reverb
+- [chat-messenger](https://github.com/Eng-Ahmed-Mostafa/chat-messenger): real-time chat with Laravel, Livewire and Reverb
 - [school_management_system](https://github.com/Eng-Ahmed-Mostafa/school_management_system): bilingual school admin panel
-- [cv_e-commerce](https://github.com/Eng-Ahmed-Mostafa/cv_e-commerce): e-commerce app with a web storefront and a JWT API
+- [e-commerce-store](https://github.com/Eng-Ahmed-Mostafa/e-commerce-store): e-commerce app with a web storefront and a JWT API
 - [ITI_Final_Project](https://github.com/Eng-Ahmed-Mostafa/ITI_Final_Project): bilingual blog and CMS
-- [invoices](https://github.com/Eng-Ahmed-Mostafa/invoices): invoice management dashboard
+- [invoice-dashboard](https://github.com/Eng-Ahmed-Mostafa/invoice-dashboard): invoice management dashboard
